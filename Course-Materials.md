@@ -48,4 +48,9 @@ Volume 1 - 2
 - Double Under Pass Part 3 | 18:10 - 22:23
 - Double Under Pass Part 4 | 22:23 - 25:23
 
+## Pin Escapes
+
+[Pin Escapes & Turtle Escapes: BJJ Fundamentals - Go Further Faster By John Danaher](https://bjjfanatics.com/products/pin-escapes-turtle-escapes-bjj-fundamentals-go-further-faster-by-john-danaher)
+
+Elbow Escapes
 
