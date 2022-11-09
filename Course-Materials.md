@@ -20,11 +20,22 @@ _Ankle pick (kibisu gaeshi) (Volume 6) 00:34:04 - 00:40:37_ - **From Cross Colla
 
 ## Passing
 
+[Passing The Guard: BJJ Fundamentals - Go Further Faster By John Danaher](https://bjjfanatics.com/products/passing-the-guard-bjj-fundamentals-go-further-faster-by-john-danaher)
+
+Negate Advantage Completion Guard Passing Model - NAC Open Guard Passing Method
+
 Double Under Pass
+
+
+(Volume 3) 1:34 - 26:12
+
+## Guard Escapes
 
 [Passing The Guard: BJJ Fundamentals - Go Further Faster By John Danaher](https://bjjfanatics.com/products/passing-the-guard-bjj-fundamentals-go-further-faster-by-john-danaher)
 
-(Volume 3) 1:34 - 26:12
+Escaping Closed Guard
+
+Volume 1 - 2
 
 ## Guard Retention
 
