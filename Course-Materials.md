@@ -25,3 +25,16 @@ Double Under Pass
 [Passing The Guard: BJJ Fundamentals - Go Further Faster By John Danaher](https://bjjfanatics.com/products/passing-the-guard-bjj-fundamentals-go-further-faster-by-john-danaher)
 
 (Volume 3) 1:34 - 26:12
+
+## Guard Retention
+
+(Volume 1 - 5) Need to simplify as much as possible
+
+(Volume 6)
+- The Specific Theory of Guard Retention 0:00
+- Double Under Pass | 4:20 - 13:57
+- Double Under Pass Part 2 | 13:57 - 18:10
+- Double Under Pass Part 3 | 18:10 - 22:23
+- Double Under Pass Part 4 | 22:23 - 25:23
+
+
