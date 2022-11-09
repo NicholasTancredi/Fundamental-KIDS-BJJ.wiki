@@ -60,12 +60,16 @@ Elbow Escapes
 
 Volume 6 - 7
 
+Covers maintaining a pin from a half guard pass.
+
 [Passing The Guard: BJJ Fundamentals - Go Further Faster By John Danaher](https://bjjfanatics.com/products/passing-the-guard-bjj-fundamentals-go-further-faster-by-john-danaher)
 
 Volume 8
+
+Covers getting and maintaining a pin from a guard pass.
 
 [New Wave Jiu Jitsu: Mounted Pin Attacks - The 4x4 Mount System By John Danaher](https://bjjfanatics.com/products/new-wave-jiu-jitsu-mounted-pin-attacks-the-4x4-mount-system-by-john-danaher)
 
 Volume 1 - 2
 
-Covers mechanics of pinning and getting to mount
+Covers mechanics of pinning and getting to mount.
