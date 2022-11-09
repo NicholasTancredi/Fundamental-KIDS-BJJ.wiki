@@ -14,6 +14,17 @@
 
 Focus on Elbow Escapes
 
+## Guard Retention
+
+(Volume 1 - 5) Need to simplify as much as possible
+
+(Volume 6)
+- The Specific Theory of Guard Retention 0:00
+- Double Under Pass | 4:20 - 13:57
+- Double Under Pass Part 2 | 13:57 - 18:10
+- Double Under Pass Part 3 | 18:10 - 22:23
+- Double Under Pass Part 4 | 22:23 - 25:23
+
 ## Takedowns
 [Feet To Floor: Volume 1 Fundamental Standing Skills By John Danaher](https://bjjfanatics.com/products/feet-to-floor-volume-one-fundamental-standing-skills-by-john-danaher)
 
@@ -32,7 +43,7 @@ _Ankle pick (kibisu gaeshi) (Volume 5) 00:10:17 - 00:14:46_ - **From Open Guard 
 
 _Ankle pick (kibisu gaeshi) (Volume 6) 00:34:04 - 00:40:37_ - **From Cross Collar Cuff & Bicep Guard - (Training Partner Standing)**
 
-## Open Guard Passing
+## Guard Passing
 
 [Passing The Guard: BJJ Fundamentals - Go Further Faster By John Danaher](https://bjjfanatics.com/products/passing-the-guard-bjj-fundamentals-go-further-faster-by-john-danaher)
 
@@ -50,17 +61,6 @@ Double Under Pass
 Escaping Closed Guard
 
 Volume 1 - 2
-
-## Guard Retention
-
-(Volume 1 - 5) Need to simplify as much as possible
-
-(Volume 6)
-- The Specific Theory of Guard Retention 0:00
-- Double Under Pass | 4:20 - 13:57
-- Double Under Pass Part 2 | 13:57 - 18:10
-- Double Under Pass Part 3 | 18:10 - 22:23
-- Double Under Pass Part 4 | 22:23 - 25:23
 
 ## Pinning
 
@@ -80,4 +80,4 @@ Covers getting and maintaining a pin from a guard pass.
 
 Volume 1 - 2
 
-Covers mechanics of pinning and getting to mount.
+Covers mechanics of pinning and getting too mount.
