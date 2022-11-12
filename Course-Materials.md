@@ -25,6 +25,11 @@ Focus on Elbow Escapes
 - Double Under Pass Part 3 | 18:10 - 22:23
 - Double Under Pass Part 4 | 22:23 - 25:23
 
+## Pulling Guard
+[Feet To Floor: Volume 1 Fundamental Standing Skills By John Danaher](https://bjjfanatics.com/products/feet-to-floor-volume-one-fundamental-standing-skills-by-john-danaher)
+
+_Pulling Guard: (Volume 1) 0:45:25_
+
 ## Takedowns
 [Feet To Floor: Volume 1 Fundamental Standing Skills By John Danaher](https://bjjfanatics.com/products/feet-to-floor-volume-one-fundamental-standing-skills-by-john-danaher)
 
