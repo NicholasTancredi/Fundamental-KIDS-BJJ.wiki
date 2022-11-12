@@ -29,6 +29,7 @@ Focus on Elbow Escapes
 [Feet To Floor: Volume 3 By John Danaher](https://bjjfanatics.com/products/feet-to-floor-volume-3-by-john-danaher)
 
 _Pulling Guard - A New Philosophy of Guard Pulling: (Volume 1) 0:45:25_
+_Conservative Guard Pull: (Volume 1) 0:48:20 - 0:48:28_
 
 ## Takedowns
 [Feet To Floor: Volume 1 Fundamental Standing Skills By John Danaher](https://bjjfanatics.com/products/feet-to-floor-volume-one-fundamental-standing-skills-by-john-danaher)
