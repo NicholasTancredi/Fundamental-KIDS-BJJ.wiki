@@ -11,4 +11,4 @@ The first skill you should develop is to free yourself from positional pins.
 
 Learn to work from bottom position first because you won't have the skills to stay on top.
 
-Danaher recommends starting with Half Guard first.
+Danaher recommends starting with the Half Guard first.
