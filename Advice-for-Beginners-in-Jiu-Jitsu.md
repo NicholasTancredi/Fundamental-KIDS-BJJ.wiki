@@ -9,6 +9,6 @@ Skill Development in order of priority
 
 The first skill you should develop is to free yourself from positional pins.
 
-Learn to work from on bottom position first because you won't have the skills to stay on top.
+Learn to work from bottom position first because you won't have the skills to stay on top.
 
 Danaher recommends starting with Half Guard first.
