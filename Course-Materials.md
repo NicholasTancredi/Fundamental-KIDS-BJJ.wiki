@@ -28,7 +28,7 @@ Focus on Elbow Escapes
 ## Pulling Guard
 [Feet To Floor: Volume 1 Fundamental Standing Skills By John Danaher](https://bjjfanatics.com/products/feet-to-floor-volume-one-fundamental-standing-skills-by-john-danaher)
 
-_Pulling Guard: (Volume 1) 0:45:25_
+_Pulling Guard: (Volume 3) 0:45:25_
 
 ## Takedowns
 [Feet To Floor: Volume 1 Fundamental Standing Skills By John Danaher](https://bjjfanatics.com/products/feet-to-floor-volume-one-fundamental-standing-skills-by-john-danaher)
