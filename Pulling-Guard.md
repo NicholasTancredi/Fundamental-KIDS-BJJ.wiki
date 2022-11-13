@@ -2,8 +2,8 @@
 [Feet To Floor: Volume 3 By John Danaher](https://bjjfanatics.com/products/feet-to-floor-volume-3-by-john-danaher)
 
 Pulling to a Tripod Sweep | 2:01:58
-
-When pulling guard, a defensive "pullback" reaction is an intelligent move on the part of your training partner. For example, Jui-Jitsu 101's most common guard pulling method is this: from symmetrical grips, where we both have the same side sleeve and a lapel, we pull our training partner forward to square their hips up. Then we take our far foot on the sleeve side and put it in the centre of our training partner's hips at the belt while landing on the ground on our hip and shoulder on the same side. As a result, they're in our open guard, and now we are ready to play.
+### Pulling to open guard
+Jui-Jitsu 101's most common guard pulling method is this: from symmetrical grips, where we both have the same side sleeve and a lapel, we pull our training partner forward to square their hips up. Then we take our far foot on the sleeve side and put it in the centre of our training partner's hips at the belt while landing on the ground on our hip and shoulder on the same side. As a result, they're in our open guard, and now we are ready to play.
 
 <img width="1376" alt="Layer 1" src="https://user-images.githubusercontent.com/6402140/201518043-73c62c5a-5e5a-49cf-8d08-81aecd17e6ff.png">
 <img width="1376" alt="Screen Shot 2022-11-13 at 6 43 41 AM" src="https://user-images.githubusercontent.com/6402140/201518050-f864c9f8-33cd-4c06-9e66-56da6e93bd71.png">
