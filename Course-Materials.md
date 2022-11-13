@@ -25,13 +25,23 @@ Focus on Elbow Escapes
 - Double Under Pass Part 3 | 18:10 - 22:23
 - Double Under Pass Part 4 | 22:23 - 25:23
 
-## Pulling Guard
+## Standup
+### Pulling Guard
 [Feet To Floor: Volume 3 By John Danaher](https://bjjfanatics.com/products/feet-to-floor-volume-3-by-john-danaher)
 
-_Pulling Guard - A New Philosophy of Guard Pulling: (Volume 1) 0:45:25_
-_Conservative Guard Pull: (Volume 1) 0:48:20 - 0:48:28_
+#### Combines with takedown lesson
+- Fake Guard Pull to Ankle Pick | 1:55:59
+- Pulling to a Tripod Sweep | 2:01:58
 
-## Takedowns
+##### More on guard pulling
+- _Pulling Guard - A New Philosophy of Guard Pulling: (Volume 1) 0:45:25_
+- _Conservative Guard Pull: (Volume 1) 0:48:20 - 0:48:28_
+- _Pulling to a Sweep: (Volume 2)_
+- _Pulling to Advantage: (Volume 3)_
+- _Pull to Position, Pull Counters: (Volume 4)_
+
+
+### Takedowns
 [Feet To Floor: Volume 1 Fundamental Standing Skills By John Danaher](https://bjjfanatics.com/products/feet-to-floor-volume-one-fundamental-standing-skills-by-john-danaher)
 
 _Ankle Picks: (Volume 5) 0:00:00 to 2:19:20_
